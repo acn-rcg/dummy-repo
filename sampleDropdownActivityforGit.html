@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1>PARTICIPANTS: </h1>
+
+<select id="test-dropdown" onchange="choice1(this)">
+    <option value="1">John Doe</option>
+    <option value="2">Jane Doe</option>
+    <option value="3">Wilma</option>
+    <option value="4">Jared</option>
+    <option value="5">Cook</option>
+    <option value="6">Martin</option>
+    <option value="7">Joey</option>
+    <option value="8">Ivan</option>
+    <option value="9">Igor</option>
+    <option value="10">Lee</option>
+    <option value="11">Olyver</option>
+    <option value="12">Jasper</option>
+    <option value="13">Lucky</option>
+    <option value="14">Edmund</option>
+    <option value="15">James</option>
+    <option value="16">Phil</option>
+    <option value="17">Mac</option>
+    <option value="18">rommel.galarpe</option>
+    <option value="19">Miles</option>
+    <option value="20">Austin</option>
+    <option value="21">Ellie</option>
+    <option value="22">Amy</option>
+    <option value="23">Zeke</option>
+    <option value="24">Joshua Natividad</option>
+</select>
+
+<script>
+	function choice1(select) {
+    	alert("Hello, "+select.options[select.selectedIndex].text + "!");
+}
+</script>
+
+</body>
+</html>
